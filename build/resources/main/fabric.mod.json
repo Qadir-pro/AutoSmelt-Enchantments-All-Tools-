@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "autosmelt",
+	"version": "1.0.0",
+	"name": "Auto Smelt Enchantment",
+	"description": "Auto Smelt enchantment - instantly smelts mined items with furnace recipes.",
+	"authors": [
+		"Qadir"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/autosmelt/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.autosmelt.AutoSmeltMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
